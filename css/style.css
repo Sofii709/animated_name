@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000;
+  font-family: Gravitas One;
+}
+
+p {
+  position: relative;
+  text-transform: uppercase;
+  font-size: 6em;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #000, #fff, #000);
+  background-repeat: no-repeat;
+  background-size: 80%;
+  animation: animate 5s linear infinite;
+}
+
+@keyframes animate {
+  0% {
+    background-position: -500%;
+    transform: rotateY(0);
+  }
+  100% {
+    background-position: 500%;
+    transform: rotateY(400deg);
+  }
+}
